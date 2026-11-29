@@ -1,127 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Morgan Bett | Web Developer & ICT Support Technician</title>
-<meta name="description" content="Morgan Bett is an ICT diploma holder, web developer and ICT support technician based in Kenya.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morgan Bett | Web Developer & ICT Support Technician</title><meta name="description" content="Morgan Bett is an ICT diploma holder, web developer and ICT support technician in Kenya.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#F5F7FA;--surface:#FFFFFF;--ink:#14213D;--muted:#4A5568;--line:#D9DFE8;--accent:#F2A33A;--accent-ink:#14213D;--hero:#14213D;--hero-ink:#F5F7FA;
---head:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1422;--surface:#142038;--ink:#EEF2F8;--muted:#A9B4C6;--line:#26344F;--hero:#142038}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--body)}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:4.25rem}
-.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font:700 1.1rem var(--head)}
-.brand img{width:2.5rem;height:2.5rem}
-nav a{text-decoration:none;margin-left:1.4rem;font-weight:500;color:var(--muted)}
-nav a:hover{color:var(--ink)}
-.hero{background:var(--hero);color:var(--hero-ink);padding:5rem 0 5.5rem}
-.hero .wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:center}
-.hero h1{font:800 clamp(2.8rem,8vw,5.6rem)/.98 var(--head);margin:0 0 1.2rem;letter-spacing:-.03em}
-.hero p{max-width:34rem;color:#C9D3E3;margin:0 0 2rem}
-.role{font:500 1rem var(--body);color:var(--accent);margin:0 0 1rem}
-.btns{display:flex;flex-wrap:wrap;gap:.8rem}
-.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:.6rem;font-weight:500;text-decoration:none;border:2px solid var(--accent)}
-.btn.primary{background:var(--accent);color:var(--accent-ink)}
-.btn.ghost{color:var(--hero-ink)}
-.btn:hover{transform:translateY(-2px)}
-.hero img{width:min(100%,17rem);justify-self:center;border-radius:2rem;box-shadow:0 0 0 .6rem rgba(242,163,58,.25)}
-section{padding:4.5rem 0}
-h2{font:700 clamp(1.8rem,4vw,2.6rem)/1.1 var(--head);margin:0 0 .6rem;letter-spacing:-.02em}
-.lead{color:var(--muted);max-width:40rem;margin:0 0 2.2rem}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem}
-.card{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:.4rem .9rem .9rem .4rem;padding:1.5rem}
-.card h3{font:700 1.2rem var(--head);margin:0 0 .4rem}
-.card p{margin:0;color:var(--muted)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2rem}
-.skills h3{font:700 1.15rem var(--head);margin:0 0 .8rem}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0;list-style:none}
-.chips li{background:var(--surface);border:1px solid var(--line);border-radius:2rem;padding:.3rem .9rem;font-size:.95rem}
-.about{background:var(--surface);border-block:1px solid var(--line)}
-.about p{max-width:42rem;margin:0 0 1rem}
-.contact-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.2rem;margin-top:1.5rem}
-.contact-list a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1.3rem;text-decoration:none}
-.contact-list a:hover{border-color:var(--accent)}
-.contact-list b{display:block;font:700 1.05rem var(--head)}
-.contact-list span{color:var(--muted);overflow-wrap:anywhere}
-footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
-@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero img{order:-1;width:8rem;justify-self:start}nav a{margin-left:.9rem}.hero{padding:3rem 0}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
-</style>
-</head>
-<body>
-<header>
- <div class="wrap">
-  <a class="brand" href="#top"><img src="logo.svg" alt="MB logo">Morgan Bett</a>
-  <nav aria-label="Main"><a href="#services">Services</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
- </div>
-</header>
-
-<main id="top">
- <div class="hero">
-  <div class="wrap">
-   <div>
-    <p class="role">Web Developer and ICT Support Technician</p>
-    <h1>Morgan Bett</h1>
-    <p>I build clean, fast websites and keep computers, networks and people's tech running smoothly. ICT diploma holder, based in Kenya.</p>
-    <div class="btns">
-     <a class="btn primary" href="#contact">Hire me</a>
-     <a class="btn ghost" href="https://wa.me/254741807773">Chat on WhatsApp</a>
-    </div>
-   </div>
-   <img src="logo.svg" alt="Morgan Bett monogram logo">
-  </div>
- </div>
-
- <section id="services">
-  <div class="wrap">
-   <h2>What I can do for you</h2>
-   <p class="lead">Two things I do well: build websites, and fix and set up the tech people rely on every day.</p>
-   <div class="services">
-    <div class="card"><h3>Website development</h3><p>Responsive personal, business and portfolio websites that load fast and look right on any phone or laptop.</p></div>
-    <div class="card"><h3>ICT support</h3><p>Troubleshooting computers, installing software and operating systems, and helping users get unstuck.</p></div>
-    <div class="card"><h3>Network setup</h3><p>Setting up and fixing Wi-Fi, LAN connections, routers and shared printers for homes and small offices.</p></div>
-   </div>
-  </div>
- </section>
-
- <section id="skills" class="about">
-  <div class="wrap">
-   <h2>Skills</h2>
-   <p class="lead">A mix of web development and hands-on ICT support.</p>
-   <div class="skills">
-    <div><h3>Web development</h3><ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive design</li><li>Git and GitHub</li><li>Website hosting</li></ul></div>
-    <div><h3>ICT support</h3><ul class="chips"><li>Hardware troubleshooting</li><li>Windows installation</li><li>Software installation</li><li>Printer and peripheral setup</li><li>Helpdesk support</li><li>Virus removal</li></ul></div>
-    <div><h3>Networking and security</h3><ul class="chips"><li>LAN and Wi-Fi setup</li><li>TCP/IP basics</li><li>Router configuration</li><li>Data backup and recovery</li><li>Antivirus and security basics</li></ul></div>
-    <div><h3>Everyday office tech</h3><ul class="chips"><li>Microsoft Office</li><li>Google Workspace</li><li>Email setup</li><li>Cloud storage</li><li>Computer maintenance</li><li>Basic user training</li></ul></div>
-   </div>
-  </div>
- </section>
-
- <section id="contact">
-  <div class="wrap">
-   <h2>Let's work together</h2>
-   <p class="lead">Need a website or tech support? Reach out and I will get back to you.</p>
-   <div class="contact-list">
-    <a href="tel:+254741807773"><b>Call</b><span>0741 807 773</span></a>
-    <a href="https://wa.me/254741807773"><b>WhatsApp</b><span>0741 807 773</span></a>
-    <a href="mailto:morganbett886@gmail.com"><b>Email</b><span>morganbett886@gmail.com</span></a>
-   </div>
-  </div>
- </section>
-</main>
-
-<footer><div class="wrap">&copy; <span id="y">2026</span> Morgan Bett. All rights reserved.</div></footer>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="logo.svg" alt="MB logo">Morgan Bett</a><nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap"><div>
+<p class="role">Web Developer and ICT Support Technician</p><h1>Morgan Bett</h1>
+<p>I build clean, fast websites and keep computers, networks and people's tech running smoothly. ICT diploma holder, based in Kenya.</p>
+<div class="btns"><a class="btn primary" href="services.html">See my services</a><a class="btn ghost" href="contact.html">Contact me</a></div></div>
+<img src="logo.svg" alt="Morgan Bett monogram logo"></div></div>
+<section><div class="wrap"><h2>How I can help</h2><p class="lead">Two main areas: websites that represent you well, and ICT support that keeps your work moving.</p>
+<div class="grid">
+<div class="card"><h3>Website development</h3><p>Responsive business, portfolio and landing pages that load fast on any phone or laptop.</p></div>
+<div class="card"><h3>ICT support</h3><p>Troubleshooting, installations, virus removal and everyday help for computers and users.</p></div>
+<div class="card"><h3>Network setup</h3><p>Wi-Fi, LAN, routers and shared printers set up properly for homes and small offices.</p></div></div>
+<p style="margin-top:1.6rem"><a href="services.html"><b>View all services and what is included</b></a></p></div></section>
+<section class="alt"><div class="wrap"><h2>Why work with me</h2><p class="lead">Practical skills, clear communication and work that is finished properly.</p>
+<div class="grid">
+<div class="card"><h3>Trained in ICT</h3><p>I hold a diploma in ICT, covering hardware, software, networking and web technologies.</p></div>
+<div class="card"><h3>Plain language</h3><p>I explain problems and fixes simply, so you always know what is being done and why.</p></div>
+<div class="card"><h3>Easy to reach</h3><p>Call, WhatsApp or email. I reply quickly and agree on the work and cost before I start.</p></div></div></div></section>
+<section class="cta"><div class="wrap"><h2>Need a website or tech help?</h2><p>Tell me what you need and I will reply with a plan and a quote.</p><div class="btns"><a class="btn primary" href="contact.html">Get a quote</a><a class="btn ghost" href="https://wa.me/254741807773">Chat on WhatsApp</a></div></div></section></main>
+<footer><div class="wrap"><div>&copy; <span id="y">2026</span> Morgan Bett. All rights reserved.</div><div><a href="tel:+254741807773">0741 807 773</a><a href="mailto:morganbett886@gmail.com">morganbett886@gmail.com</a></div></div></footer>
 <script>try{document.getElementById("y").textContent=new Date().getFullYear()}catch(e){}</script>
-</body>
-</html>
+</body></html>

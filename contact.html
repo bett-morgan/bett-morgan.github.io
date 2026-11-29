@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Morgan Bett</title><meta name="description" content="Contact Morgan Bett for web development and ICT support.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="logo.svg" alt="MB logo">Morgan Bett</a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>Contact</h1><p>Send a message and I will get back to you.</p></div></div>
+<section><div class="wrap contact-cols">
+<div><h2>Get in touch</h2><p class="lead">Reach me directly, or use the form.</p><div class="contact-list">
+<a href="tel:+254741807773"><b>Call</b><span>0741 807 773</span></a>
+<a href="https://wa.me/254741807773"><b>WhatsApp</b><span>0741 807 773</span></a>
+<a href="mailto:morganbett886@gmail.com"><b>Email</b><span>morganbett886@gmail.com</span></a></div></div>
+<div><h2>Request a quote</h2><p class="lead">Fill this in and it opens your email app with the message ready to send.</p>
+<form id="f"><label>Your name<input id="n" required autocomplete="name"></label>
+<label>Service needed<select id="s"><option>Website development</option><option>ICT support and repairs</option><option>Networking</option><option>Office and email setup</option><option>Computer training</option><option>Other</option></select></label>
+<label>Your message<textarea id="m" required></textarea></label>
+<button class="btn primary" type="submit">Send message</button></form></div></div></section>
+<script>document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();var n=document.getElementById("n").value,s=document.getElementById("s").value,m=document.getElementById("m").value;
+location.href="mailto:morganbett886@gmail.com?subject="+encodeURIComponent("Enquiry: "+s)+"&body="+encodeURIComponent("Hi Morgan,\n\n"+m+"\n\nFrom: "+n)})</script></main>
+<footer><div class="wrap"><div>&copy; <span id="y">2026</span> Morgan Bett. All rights reserved.</div><div><a href="tel:+254741807773">0741 807 773</a><a href="mailto:morganbett886@gmail.com">morganbett886@gmail.com</a></div></div></footer>
+<script>try{document.getElementById("y").textContent=new Date().getFullYear()}catch(e){}</script>
+</body></html>
